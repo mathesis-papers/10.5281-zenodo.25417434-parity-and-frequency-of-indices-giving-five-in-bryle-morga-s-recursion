@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Parity and frequency of indices giving five in Bryle Morga's recursion"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-19"
+version: "1"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/oeis-a374911-value-five-parity?version=1"
+license: "CC-BY-4.0"

@@ -1,0 +1,189 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:oeis-a374911-value-five-parity:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "249a2bca7203560af182ff16b01b1d69b21aad8b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/249a2bca7203560af182ff16b01b1d69b21aad8b/D5/S3/Arith/Congruence/PowerResidueRecursionFive.lean"
+      },
+      "lineage": "collected:oeis-a374911-value-five-parity:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "oeis-a374911-value-five-parity",
+      "scope": "in_scope",
+      "statement": "For $n\\ge1$ we have\n\\[\n a(n)=5 \\quad\\Longleftrightarrow\\quad\n y_n=1 \\ \\text{ and }\\ x_n=2^k \\ \\text{for some integer } k\\ge1.\n\\]\nEvery such $n$ is a multiple of $4$, and either $8\\mid n$ or $5\\mid n$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Parity and frequency of indices giving five in Bryle Morga's recursion",
+      "toolchain": null,
+      "version": 1,
+      "work": "oeis-a374911-value-five-parity"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:oeis-a374911-value-five-parity:1:s2",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "249a2bca7203560af182ff16b01b1d69b21aad8b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/249a2bca7203560af182ff16b01b1d69b21aad8b/D5/S3/Arith/Congruence/PowerResidueRecursionFive.lean"
+      },
+      "lineage": "collected:oeis-a374911-value-five-parity:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "oeis-a374911-value-five-parity",
+      "scope": "in_scope",
+      "statement": "The indices giving $1,2,3,4$ are respectively $\\{0\\}$, $\\{1\\}$,\n$\\{2^j:j\\ge1\\}$ and $\\{3,9\\}$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Parity and frequency of indices giving five in Bryle Morga's recursion",
+      "toolchain": null,
+      "version": 1,
+      "work": "oeis-a374911-value-five-parity"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:oeis-a374911-value-five-parity:1:s3",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "249a2bca7203560af182ff16b01b1d69b21aad8b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/249a2bca7203560af182ff16b01b1d69b21aad8b/D5/S3/Arith/Congruence/PowerResidueRecursionFive.lean"
+      },
+      "lineage": "collected:oeis-a374911-value-five-parity:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "oeis-a374911-value-five-parity",
+      "scope": "in_scope",
+      "statement": "Let $m>1$ be odd and coprime to $3$. Put\n\\[\n d=\\operatorname{ord}_m(2),\\qquad h=\\operatorname{ord}_m(3),\n \\qquad B=1+\\lfloor\\log_2 m\\rfloor .\n\\]\nFor $s\\ge0$ and $n=m2^s$,\n\\[\n a(n)=5 \\quad\\Longleftrightarrow\\quad\n s\\ge2,\\quad h\\mid n,\\quad (n-s)\\bmod d<B .\n\\]\nIf $h_o\\nmid m$, there are no solutions. Otherwise put\n$S=\\max(2,v_2(h),v_2(d))$ and $L=\\operatorname{lcm}(d,e)$, where\n$e=\\operatorname{ord}_{d_o}(2)$ for $d_o>1$ and $e=1$ for $d_o=1$.\nIn every block of $L$ consecutive exponents starting at or above $S$,\nexactly $LB/d$ give five.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Parity and frequency of indices giving five in Bryle Morga's recursion",
+      "toolchain": null,
+      "version": 1,
+      "work": "oeis-a374911-value-five-parity"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:oeis-a374911-value-five-parity:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "249a2bca7203560af182ff16b01b1d69b21aad8b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/249a2bca7203560af182ff16b01b1d69b21aad8b/D5/S3/Arith/Congruence/PowerResidueRecursionFive.lean"
+      },
+      "lineage": "collected:oeis-a374911-value-five-parity:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "oeis-a374911-value-five-parity",
+      "scope": "in_scope",
+      "statement": "For $5\\cdot2^s$ the successful exponents are $s\\ge2$ with\n$s\\bmod4\\in\\{0,2,3\\}$. For $17\\cdot2^s$ they are $s\\ge4$ with\n$s\\bmod8\\in\\{0,4,5,6,7\\}$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Parity and frequency of indices giving five in Bryle Morga's recursion",
+      "toolchain": null,
+      "version": 1,
+      "work": "oeis-a374911-value-five-parity"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:oeis-a374911-value-five-parity:1:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "249a2bca7203560af182ff16b01b1d69b21aad8b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/249a2bca7203560af182ff16b01b1d69b21aad8b/D5/S3/Arith/Congruence/PowerResidueRecursionFive.lean"
+      },
+      "lineage": "collected:oeis-a374911-value-five-parity:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "oeis-a374911-value-five-parity",
+      "scope": "in_scope",
+      "statement": "The value three occurs in $b$ exactly when\n$\\gcd(A,C-1)>1$ or $\\gcd(C,A-1)>1$. In particular the bases $3,5$\ngive a negative answer to the general question.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Parity and frequency of indices giving five in Bryle Morga's recursion",
+      "toolchain": null,
+      "version": 1,
+      "work": "oeis-a374911-value-five-parity"
+    }
+  ]
+}
