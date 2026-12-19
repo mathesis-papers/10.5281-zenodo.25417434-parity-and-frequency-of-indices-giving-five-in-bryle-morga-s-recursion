@@ -5,13 +5,15 @@
 We answer Bryle Morga's parity question in OEIS A374911 (revision 26, penultimate comment) by showing that the least odd prime factor forces every index giving five to be divisible by four. For each fixed odd part we determine exactly which exponents of two work. Whenever one works, the successful exponents recur periodically after a finite initial segment, with an explicit positive frequency.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25417435](https://doi.org/10.5281/zenodo.25417435)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25417434](https://doi.org/10.5281/zenodo.25417434)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [oeis-a374911-value-five-parity](https://mathesis-omega-research.apps.chrono-ai.fun/papers/oeis-a374911-value-five-parity?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Parity and frequency of indices giving five in Bryle Morga's recursion. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/oeis-a374911-value-five-parity?version=1
+Haobo Ma, Wenlin Zhang (2026). Parity and frequency of indices giving five in Bryle Morga's recursion. Mathesis, version 1. https://doi.org/10.5281/zenodo.25417435
 
 ## Statement progress
 
